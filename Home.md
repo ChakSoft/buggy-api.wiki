@@ -1,3 +1,3 @@
 ## Summary
 
-* [Authentication](wiki/authentication)
+* [Authentication](wiki/Authentication)
